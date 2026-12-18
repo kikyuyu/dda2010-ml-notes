@@ -17,6 +17,7 @@ export default function TopNav() {
             {m.num} {m.titleZh}
           </NavLink>
         ))}
+        <NavLink to="/practice">📋 作业题库</NavLink>
         <NavLink to="/traps">⚡ 考前冲刺</NavLink>
       </nav>
       <div className="spacer" />

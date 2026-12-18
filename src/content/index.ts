@@ -61,9 +61,27 @@ export const modules: CourseModule[] = [
     num: '07',
     titleEn: 'Dimensionality Reduction & PCA',
     titleZh: '降维与 PCA',
-    desc: 'Principal Component Analysis：主成分、方差最大化投影、Explained Variance、Kernel PCA。',
-    lectureIds: ['l18'],
-    examFocus: 'PCA 是 feature extraction、PC1 是方差最大方向、kernel PCA 与 kernel SVM 的搭配效果。',
+    desc: 'Principal Component Analysis：主成分、方差最大化投影、Explained Variance、主成分个数选择（Elbow / Threshold）、Kernel PCA。',
+    lectureIds: ['l18', 'l19'],
+    examFocus: 'PCA 是 feature extraction、PC1 是方差最大方向、elbow vs threshold method 区分、kernel PCA 是先核映射再线性 PCA。',
+  },
+  {
+    id: 'neural',
+    num: '08',
+    titleEn: 'Neural Networks: MLP, CNN & RNN',
+    titleZh: '神经网络：MLP、CNN 与 RNN',
+    desc: 'ANN 动机与人工神经元、激活函数、Perceptron 与 XOR、MLP 训练（loss、梯度下降、early stopping）、CNN（卷积、Pooling、图像分类）、RNN / LSTM / GRU（序列数据、vanishing gradient、词嵌入）。',
+    lectureIds: ['l20', 'l21', 'l22', 'l23', 'l24'],
+    examFocus: '激活函数输出范围（sigmoid/tanh/ReLU）、输出层激活+loss 配套、early stopping 取 val loss 最小、卷积与 pooling 的分工、vanishing gradient 与 LSTM 门结构、embedding 是可训练参数。',
+  },
+  {
+    id: 'review',
+    num: '09',
+    titleEn: 'Final Review',
+    titleZh: '期末总复习',
+    desc: '期末考试信息（20 判断 + 20 选择 + 2 常规题，不考 coding）、supervised 全流程串讲、各分类器速查、Bias-Variance 与 CV/Parsimony、评估指标公式、聚类与 Rand index 复习。',
+    lectureIds: ['l25'],
+    examFocus: '全课程公式与概念的最后一公里：balanced accuracy 手算、CV 流程、parsimony 方向、rand index 范围、dendrogram branch length。',
   },
 ];
 
@@ -86,10 +104,18 @@ import l15 from './lectures/l15';
 import l16 from './lectures/l16';
 import l17 from './lectures/l17';
 import l18 from './lectures/l18';
+import l19 from './lectures/l19';
+import l20 from './lectures/l20';
+import l21 from './lectures/l21';
+import l22 from './lectures/l22';
+import l23 from './lectures/l23';
+import l24 from './lectures/l24';
+import l25 from './lectures/l25';
 
 export const lectures: Record<string, Lecture> = {
   l01, l02, l03, l04, l05, l06, l07, l08, l09, l10,
-  l11, l12, l13, l14, l15, l16, l17, l18,
+  l11, l12, l13, l14, l15, l16, l17, l18, l19, l20,
+  l21, l22, l23, l24, l25,
 };
 
 export function moduleById(id: string): CourseModule | undefined {

@@ -36,7 +36,9 @@ export default function Traps() {
   return (
     <div className="page-narrow">
       <div style={{ marginBottom: 6 }}>
-        <span style={{ color: 'var(--amber)', fontWeight: 700, fontSize: 13, letterSpacing: 2 }}>MODULE 08</span>
+        <span style={{ color: 'var(--amber)', fontWeight: 700, fontSize: 13, letterSpacing: 2 }}>
+          FINAL COUNTDOWN
+        </span>
         <h1 style={{ margin: '4px 0 6px', fontSize: 27 }}>⚡ 考前冲刺 · 概念陷阱题库</h1>
         <p style={{ color: 'var(--sub)' }}>
           共 {traps.length} 张陷阱卡片（其中 {fCount} 个典型错误说法），全部来自课件知识点与 Assignment 判断题归纳。

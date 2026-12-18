@@ -38,7 +38,15 @@ function Quiz({ block }: { block: Extract<Block, { kind: 'quiz' }> }) {
           {open[i] && (
             <div className="q-reveal">
               <div>
-                <span className="q-ans">✔ {q.answer}</span>
+                {q.type === 'tf' ? (
+                  q.answer.trim().toUpperCase().startsWith('T') ? (
+                    <span className="q-ans">✔ TRUE</span>
+                  ) : (
+                    <span className="q-ans q-ans-f">✗ FALSE</span>
+                  )
+                ) : (
+                  <span className="q-ans">✔ {q.answer}</span>
+                )}
               </div>
               {q.explain && <div className="q-exp" dangerouslySetInnerHTML={{ __html: q.explain }} />}
             </div>
@@ -167,7 +175,7 @@ export function Block({ block }: { block: Block }) {
       return (
         <div className="block trap">
           <div className="tr-head">
-            <span className={`tr-badge ${block.verdict.toLowerCase()}`}>{block.verdict === 'T' ? 'TRUE' : 'FALSE'}</span>
+            <span className={`tr-badge ${block.verdict.toLowerCase()}`}>{block.verdict === 'T' ? '✔ TRUE' : '✗ FALSE'}</span>
             <span className="tr-claim" dangerouslySetInnerHTML={{ __html: block.claim }} />
           </div>
           <div className="tr-explain" dangerouslySetInnerHTML={{ __html: block.explain }} />

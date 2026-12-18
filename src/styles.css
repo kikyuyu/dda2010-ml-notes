@@ -227,6 +227,13 @@ table.data tr:nth-child(even) td { background: #141c2d; }
   padding: 10px 14px; font-size: 13.5px;
 }
 .quiz-item .q-reveal .q-ans { color: var(--green); font-weight: 700; }
+.quiz-item .q-reveal .q-ans-f { color: var(--red); }
+.ptabs { display: flex; gap: 8px; margin: 14px 0 4px; flex-wrap: wrap; }
+.ptabs .ptab {
+  font-family: var(--font); font-size: 13px; cursor: pointer; padding: 6px 16px;
+  border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--sub);
+}
+.ptabs .ptab.active { background: rgba(79, 142, 247, .15); border-color: var(--blue); color: var(--txt); font-weight: 600; }
 .quiz-item .q-reveal .q-exp { color: var(--sub); margin-top: 4px; }
 .quiz-item button.q-btn {
   font-family: var(--font); font-size: 12.5px; cursor: pointer;

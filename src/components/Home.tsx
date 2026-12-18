@@ -9,8 +9,9 @@ export default function Home() {
         <h1>DDA2010 Applied Machine Learning</h1>
         <div className="en">从零开始的机器学习 · 概念全覆盖 · 考试导向</div>
         <p className="lead">
-          本站把 18 讲课件的全部知识点重新梳理为 7 大主题：专业术语与关键解释保留英文，详细讲解用中文；
-          每个算法配对比图示与读图指南；从 Assignment 反推出 70+ 个判断题陷阱。目标是：<b>不考 coding、不考繁琐计算，专攻概念理解</b>。
+          本站把 25 讲课件的全部知识点重新梳理为 9 大主题：专业术语与关键解释保留英文，详细讲解用中文；
+          每个算法配对比图示与读图指南；从 Assignment 反推出 90+ 个判断题陷阱；作业题库收录 Assignment 1–4
+          全部非 coding 题目（期末题型：20 判断 + 20 选择 + 2 常规题，12 月 22 日 18:30 开考）。目标是：<b>不考 coding、不考繁琐计算，专攻概念理解</b>。
         </p>
         <img src={fig('ml_four_tasks.png')} alt="四大机器学习任务" />
       </div>
@@ -81,7 +82,7 @@ export default function Home() {
       </div>
 
       <div className="footer">
-        DDA2010 Applied Machine Learning · 学习站 | 内容基于课程 Lecture 1–18 课件与 Assignment 1–3 整理
+        DDA2010 Applied Machine Learning · 学习站 | 内容基于课程 Lecture 1–25 课件与 Assignment 1–4 整理
       </div>
     </div>
   );

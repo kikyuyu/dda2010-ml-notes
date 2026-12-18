@@ -30,7 +30,7 @@ export interface Section {
 }
 
 export interface Lecture {
-  id: string; // l01 ... l18
+  id: string; // l01 ... l25
   num: number;
   titleEn: string;
   titleZh: string;
